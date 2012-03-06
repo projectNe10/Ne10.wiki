@@ -7,6 +7,7 @@
 * OpenCV - a library of programming functions for real time computer vision
 
 * Fast Fourier transform
+
 ***
 
 
@@ -25,10 +26,12 @@
 * Multicore aware higher level wrappers
 
 * Suggestions and participation welcome!
+
 ***
 
 
 **Q: Who can contribute?**
 
 **A:** Anyone. Simply fork the repository, add your functions making sure to match the established coding style and then request a merge.
+
 ***
