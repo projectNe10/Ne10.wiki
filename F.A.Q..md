@@ -1,4 +1,4 @@
-**Q: What additions do you have planned in the **_near_** future for Ne10?**
+**Q: What additions do you have planned in the _near_ future for Ne10?**
 A: * Box2D - A 2D Physics Engine for Games optimizations
 * OpenCV - a library of programming functions for real time computer vision
 * Fast Fourier transform
