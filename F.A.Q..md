@@ -1,21 +1,45 @@
-**Q: What additions do you have planned in the _near_ future for Ne10?**
+**Q: What is Ne10?**
 
-**A:** We hope to have some of these added mid-2012
-
-* Box2D - A 2D Physics Engine for Games optimizations
-
-* OpenCV - a library of programming functions for real time computer vision
-
-* Fast Fourier transform
+**A:** Ne10 is a library of common useful functions that have been heavily optimized for ARM-based CPUs. These functions provide a consistent well tested behavior that can be easily incorporated into applications enabling developers to make the most of the ARM Architecture. Ne10 is usable as a 'drop and go' pre-built library or as a set of modular functions that can be incorporated in a more modular "pick and mix" form where binary size might be an issue.
 
 ***
 
+**Q: What OS does Ne10 Target?**
 
-**Q: What additions do you have planned in the future for Ne10?**
+**A:** The primary OS targeted is Android, although the library is tested with Linaro Linux.
 
-**A:** These are some of the things we're considering. If you think you can help with them please let us know.
+***
 
-* Simple, common DSP operations and DSP routines to be merged in from ARM Zehpyr library
+**Q: What is the primary language API for the Ne10?**
+
+**A:** The primary API provided at this time is C. Other language bindings such as C++ may become available too.
+
+***
+
+**Q: Ne10 is Free Software?**
+
+**A:** Ne10 is free as in “Free Beer”: It is available to you for free. Ne10 is also free as in “Free Speech”: You may use the code, learn from the code, share the code, share your knowledge of what you have learned from the code and of course improve the code as you wish.
+
+***
+
+**Q: What Open Source License applies to Ne10?**
+
+**A:** Ne10 is licensed under the Apache License, Version 2.0
+
+
+***
+
+**Q: What is the Project Ne10?**
+
+**A:** Project Ne10 is the Open Source Project that hosts development of the Ne10 Library. It is lives here on github. The project hosts contributions by ARM and anyone else who wishes to contribute.
+
+***
+
+**Q: What additions does ARM have planned in the future for Ne10? Does it have a Roadmap?**
+
+**A:** Below are some of the areas the ARM guys are considering. If you think you can help with them please the ARM guys know. If you want to contribute code to cover other areas that’s good too. (See “Who can contribute?”)
+
+* Simple, common DSP operations and DSP routines
 
 * Media and data codec routines
 
@@ -23,15 +47,19 @@
 
 * Patches to other libraries
 
-* Multicore aware higher level wrappers
+* Multi-core aware higher level wrappers
 
-* Suggestions and participation welcome!
+Suggestions and participation welcome!
 
 ***
-
 
 **Q: Who can contribute?**
 
-**A:** Anyone. Simply fork the repository, add your functions making sure to match the established coding style and then request a merge.
+**A:** Anyone! Simply fork the repository, add your functions making sure to match the established coding style and then request a merge.
 
 ***
+
+
+**Q: There aren’t many functions in Ne10 yet. When will more become available?**
+
+**A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
