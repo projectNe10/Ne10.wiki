@@ -35,6 +35,12 @@
 
 ***
 
+**Q: Where can I discuss Ne10, request new features or report a potential bug?**
+
+**A:** For any of these items please open an “issue” on the github.
+
+***
+
 **Q: What additions does ARM have planned in the future for Ne10? Does it have a Roadmap?**
 
 **A:** Below are some of the areas the ARM guys are considering. If you think you can help with them please the ARM guys know. If you want to contribute code to cover other areas that’s good too. (See “Who can contribute?”)
@@ -59,6 +65,11 @@ Suggestions and participation welcome!
 
 ***
 
+**Q: How can I get help if I have problems about using NE10 library?**
+
+**A:** Please open an “issue” on the github requesting assistance and a member of the community may be able to help you.
+
+***
 
 **Q: There aren’t many functions in Ne10 yet. When will more become available?**
 
