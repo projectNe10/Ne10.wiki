@@ -96,4 +96,4 @@ Suggestions and participation welcome!
 
 **Q: There aren’t many functions in Ne10 yet. When will more become available?**
 
-<a name="abcde"/>**A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
+**A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
