@@ -1,7 +1,7 @@
 [What is Ne10?](#Q1)
 ***
 
-[](#Q1)**Q: What is Ne10?**
+**Q: What is Ne10?**
 
 **A:** Ne10 is a library of common useful functions that have been heavily optimized for ARM-based CPUs. These functions provide a consistent well tested behavior that can be easily incorporated into applications enabling developers to make the most of the ARM Architecture. Ne10 is usable as a 'drop and go' pre-built library or as a set of modular functions that can be incorporated in a more modular "pick and mix" form where binary size might be an issue.
 
@@ -76,4 +76,4 @@ Suggestions and participation welcome!
 
 **Q: There aren’t many functions in Ne10 yet. When will more become available?**
 
-**A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
+[](#Q1)**A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
