@@ -47,7 +47,7 @@
 
 **Q: What Open Source License applies to Ne10?**
 
-**A:** Ne10 is licensed under the BSD 3-clause and Apache License, Version 2.0
+**A:** Ne10 is licensed under the BSD 3-clause
 
 
 ***
