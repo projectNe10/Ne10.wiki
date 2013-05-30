@@ -31,6 +31,6 @@ else
    - Do not use tabs. Indentation is four spaces. Lines should not be much longer than 100 characters.
    - Keep consistent formatting style in each particular source file (especially if you modify the existing code).
    - Only English should be used in comments and string literals.
-   - External function names and data type names are written in mixed case. functions start with "ne10_". parameter are written in  External macros are written in upper case.
+   - External function names and data type names are written in mixed case. functions start with "ne10_". parameter are written in lowercase and "_".  External macros are written in upper case.
    - Use `EXTERN_C` macro within external functions.
    - Provide documentation for your code 
