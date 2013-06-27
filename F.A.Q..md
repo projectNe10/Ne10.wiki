@@ -29,7 +29,7 @@
 
 **Q: What OS does Ne10 Target?**
 
-**A:** The primary OS targeted is Android, although the library is tested with Linaro Linux.
+**A:** The primary OS targeted is Android, although the library is tested with Linaro Linux. As of June of 2013, an issue with the makefiles for iOS has been fixed.
 
 ***
 
