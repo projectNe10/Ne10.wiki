@@ -8,18 +8,18 @@ The session is a short guide on code style, used in NE10. The whole library is w
 Each single file must use a consistent formatting style. Currently used in NE10 and recommended formatting style looks as follows:
 
 ```c
-if( a > 5 )
+if (a > 5)
 {
     int b = a*a;
     c = c > b ? c : b + 1;
 }
-else if( abs(a) < 5 )
+else if (abs (a) < 5)
 {
     c--;
 }
 else
 {
-    printf( "a=%d is far to negative\n", a );
+    printf ("a=%d is far to negative\n", a);
 }
 ```
 
