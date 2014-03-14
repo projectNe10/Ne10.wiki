@@ -5,10 +5,7 @@
 ***
 **Q:	Who might contribute code as BSD to this BSD project?**
 
-**A:**	Academics who feel their bureaucracy for getting a CLA signed is too onerous but
-have the freedom to license their code under BSD. Individuals who simply wish to 
-contribute code without formal protections. Code contributed this way requires us to do
-an internal Third Party IP infringement (TPIP) review.
+**A:**	Individuals who simply wish to contribute code without formal protections. Code contributed this way requires ARM to do an internal Third Party IP infringement (TPIP) review. Also, academic contributors who feel their bureaucracy for getting a CLA signed is too onerous but have the freedom to license their code under BSD. 
 ***
 **Q:	Why would I contribute via a Contributor License Agreement (CLA)?**
 
