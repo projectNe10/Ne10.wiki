@@ -106,6 +106,6 @@ Suggestions and participation welcome!
 **Q: How do release version numbers work?**
 
 **A:** We are using X.Y.Z (major.minor.fix) release numbers.
-1.       If we add a new functionality or fix a serious bug, the "fix" will bump. e.g. “0.0.1”.
-2.       If we add some meaningful APIs, such as float/int32/int16 FFT or new image processing, pysics or math APIs, the version will be changed to “0.2.0”.
-3.       If we add a new meaningful module such as BLAS, the version will be changed to “1.0.0”.
+1. If we add a new functionality or fix a serious bug, the "fix" will bump. e.g. “0.0.1”.
+2. If we add some meaningful APIs, such as float/int32/int16 FFT or new image processing, pysics or math APIs, the version will be changed to “0.2.0”.
+3. If we add a new meaningful module such as BLAS, the version will be changed to “1.0.0”.
