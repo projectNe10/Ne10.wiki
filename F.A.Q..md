@@ -19,6 +19,9 @@
 [How can I get help if I have problems about using NE10 library?]()
 
 [There aren’t many functions in Ne10 yet. When will more become available?]()
+
+[How do release version numbers work?]()
+
 ***
 
 <h3 id="Q1">Q: What is Ne10?</h3>
@@ -97,3 +100,12 @@ Suggestions and participation welcome!
 **Q: There aren’t many functions in Ne10 yet. When will more become available?**
 
 **A:** ARM wanted to launch Project Ne10 into the world as soon as there was something that developers could find useful. The ARM guys have more functions that they will add over the next few months. As the project evolves we hope to see requests for future functions and contributions from other members of Project Ne10.
+
+***
+
+**Q: How do release version numbers work?**
+
+**A:** We are using X.Y.Z (major.minor.fix) release numbers.
+1.       If we add a new functionality or fix a serious bug, the "fix" will bump. e.g. “0.0.1”.
+2.       If we add some meaningful APIs, such as float/int32/int16 FFT or new image processing, pysics or math APIs, the version will be changed to “0.2.0”.
+3.       If we add a new meaningful module such as BLAS, the version will be changed to “1.0.0”.
