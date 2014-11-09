@@ -15,3 +15,7 @@ Google's Individual Contributor License Agreement. This license is for your prot
 as a Contributor as well as the protection of ARM; it does not change your rights to use
 your own Contributions for any other purpose.
 ***
+**Q:	Where can I find the CLA?**
+
+**A:**	Please see our [contribution guide](https://github.com/projectNe10/Ne10/blob/master/contributing.md). You'll find links to the CLA and instructions for submitting a pull request.
+***
