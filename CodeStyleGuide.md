@@ -21,7 +21,10 @@ Each single file must use a consistent formatting style. Currently used in NE10 
 ### Comment
 ```c
 /* This is a comment. */
-void main (void) {}
+void main (void)
+{
+    int i; // This is a comment.
+}
 ```
 ### Macro
 ```c
