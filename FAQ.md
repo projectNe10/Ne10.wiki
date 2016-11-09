@@ -1,4 +1,4 @@
-[What is Ne10?](F.A.Q.#Q1)
+[What is Ne10?](FAQ#Q1)
 
 [What OS does Ne10 Target?]()
 
