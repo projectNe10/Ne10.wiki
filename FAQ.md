@@ -1,26 +1,16 @@
-[What is Ne10?](#q-what-is-ne10)
 
-[What OS does Ne10 Target?](#q-what-os-does-ne10-target)
-
-[What is the primary language API for the Ne10?](#q-what-is-the-primary-language-api-for-the-ne10)
-
-[Ne10 is Free Software?](#q-ne10-is-free-software)
-
-[What Open Source License applies to Ne10?](#q-what-open-source-license-applies-to-ne10)
-
-[What is the Project Ne10?](#q-what-is-the-project-ne10)
-
-[Where can I discuss Ne10, request new features or report a potential bug?](#q-where-can-i-discuss-ne10-request-new-features-or-report-a-potential-bug)
-
-[What additions does ARM have planned in the future for Ne10? Does it have a Roadmap?](#q-what-additions-does-arm-have-planned-in-the-future-for-ne10-does-it-have-a-roadmap)
-
-[Who can contribute?](#q-who-can-contribute)
-
-[How can I get help if I have problems about using NE10 library?](#q-how-can-i-get-help-if-i-have-problems-about-using-ne10-library)
-
-[There aren’t many functions in Ne10 yet. When will more become available?](#q-there-arent-many-functions-in-ne10-yet-when-will-more-become-available)
-
-[How do release version numbers work?](#q-how-do-release-version-numbers-work)
+- [What is Ne10?](#q-what-is-ne10)
+- [What OS does Ne10 Target?](#q-what-os-does-ne10-target)
+- [What is the primary language API for the Ne10?](#q-what-is-the-primary-language-api-for-the-ne10)
+- [Ne10 is Free Software?](#q-ne10-is-free-software)
+- [What Open Source License applies to Ne10?](#q-what-open-source-license-applies-to-ne10)
+- [What is the Project Ne10?](#q-what-is-the-project-ne10)
+- [Where can I discuss Ne10, request new features or report a potential bug?](#q-where-can-i-discuss-ne10-request-new-features-or-report-a-potential-bug)
+- [What additions does ARM have planned in the future for Ne10? Does it have a Roadmap?](#q-what-additions-does-arm-have-planned-in-the-future-for-ne10-does-it-have-a-roadmap)
+- [Who can contribute?](#q-who-can-contribute)
+- [How can I get help if I have problems about using NE10 library?](#q-how-can-i-get-help-if-i-have-problems-about-using-ne10-library)
+- [There aren’t many functions in Ne10 yet. When will more become available?](#q-there-arent-many-functions-in-ne10-yet-when-will-more-become-available)
+- [How do release version numbers work?](#q-how-do-release-version-numbers-work)
 
 ***
 
