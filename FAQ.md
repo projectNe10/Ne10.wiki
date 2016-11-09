@@ -1,4 +1,4 @@
-[What is Ne10?](FAQ#Q1)
+[What is Ne10?](#q-what-is-ne10)
 
 [What OS does Ne10 Target?]()
 
@@ -24,7 +24,7 @@
 
 ***
 
-<h3 id="Q1">Q: What is Ne10?</h3>
+### Q: What is Ne10?
 
 **A:** Ne10 is a library of common useful functions that have been heavily optimized for ARM-based CPUs. These functions provide a consistent well tested behavior that can be easily incorporated into applications enabling developers to make the most of the ARM Architecture. Ne10 is usable as a 'drop and go' pre-built library or as a set of modular functions that can be incorporated in a more modular "pick and mix" form where binary size might be an issue.
 
